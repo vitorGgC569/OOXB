@@ -1,0 +1,4 @@
+include README.md
+include LICENSE
+recursive-include aion_core_cpp *
+recursive-include oxtacore *
